@@ -1,111 +1,103 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" alt="CTRL MIETZE — Engineering beyond limits" width="100%" />
-
-<br />
-<br />
-
-<img src="assets/profile-mark.svg" alt="CTRL MIETZE cat emblem" width="138" />
+<img src="assets/lab/hero.svg" alt="CTRL MIETZE — Your device. Your rules. Engineering beyond limits." width="100%" />
 
 # Hey, I'm Mietze. 💜
 
-**Android systems developer · Root & kernel research · Builder of Veyra**
+**Android systems developer · Independent researcher · Creator of Veyra**
 
-I build Android tools that make powerful features more accessible, understandable and controllable.  
-From kernel research to app installation, system hooks and multitasking — I'm interested in what happens *under the hood*.
+I build tools for deeper device control, explore Android internals and turn system-level ideas into real software.
 
-<br />
+<a href="https://github.com/ctrl-mietze/Veyra/releases/latest"><img src="https://img.shields.io/github/v/release/ctrl-mietze/Veyra?style=for-the-badge&amp;label=VEYRA%20ROOT&amp;labelColor=100d16&amp;color=9570ef" alt="Veyra Root latest release" /></a>
+<a href="https://github.com/ctrl-mietze?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-2e2142?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=100d16" alt="Explore repositories" /></a>
+<a href="https://www.reddit.com/r/VeyraCore/"><img src="https://img.shields.io/badge/COMMUNITY-r%2FVeyraCore-2e2142?style=for-the-badge&amp;logo=reddit&amp;logoColor=white&amp;labelColor=100d16" alt="VeyraCore community" /></a>
 
-<a href="https://github.com/ctrl-mietze/Veyra/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/Veyra_Root-v2.0.0-a36eff?style=for-the-badge&logo=android&logoColor=white" alt="Veyra Root v2.0.0" /></a>
-<a href="https://github.com/ctrl-mietze?tab=repositories"><img src="https://img.shields.io/badge/Explore-my_projects-171126?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" /></a>
-<a href="https://www.reddit.com/r/VeyraCore/"><img src="https://img.shields.io/badge/Community-r%2FVeyraCore-171126?style=for-the-badge&logo=reddit&logoColor=white" alt="VeyraCore community on Reddit" /></a>
-
-<br />
-
-`ANDROID` &nbsp;·&nbsp; `KERNELSU` &nbsp;·&nbsp; `LSPOSED` &nbsp;·&nbsp; `SHIZUKU` &nbsp;·&nbsp; `ADB` &nbsp;·&nbsp; `OPEN SOURCE`
+<sub>ANDROID INTERNALS &nbsp; / &nbsp; KERNEL RESEARCH &nbsp; / &nbsp; OPEN SOURCE</sub>
 
 </div>
 
 ---
 
-### 01 / About me
+## 01 / The Veyra ecosystem
 
-I'm a developer with a strong interest in Android internals, system integration, root frameworks and practical automation. My work revolves around building useful tools, exploring how operating systems behave and refining ideas into real projects.
-
-- **What I enjoy:** Android engineering, reverse engineering, system-level tools, automation and thoughtful UI.
-- **How I work:** inspect first, understand the risks, document decisions, test deliberately.
-- **What matters:** reproducibility, compatibility, proper upstream credits and user control.
-
-> **Build boldly. Verify carefully.** Especially when code operates near the kernel.
-
-### 02 / Featured projects
+The tools I build, the systems I explore, and the ideas I'm bringing to life. Select a project to explore its source, documentation and available releases.
 
 <div align="center">
 <table>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/Veyra"><img src="assets/cards/veyra-root.svg" alt="Veyra Root" width="100%" /></a></td>
-    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/VSI"><img src="assets/cards/vsi.svg" alt="Virtual Source Installer" width="100%" /></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/Veyra"><img src="assets/lab/veyra-root.svg" alt="Veyra Root — Evidence-first root research" width="100%" /></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/VeyraCore"><img src="assets/lab/veyra-core.svg" alt="VeyraCore — Independent root workspace" width="100%" /></a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/ctrl-mietze/CatHook-MultiTask-Launcher"><img src="assets/cards/cathook.svg" alt="CatHook MultiTask" width="100%" /></a></td>
-    <td align="center"><a href="https://github.com/ctrl-mietze/CatCore-UpdateGuard"><img src="assets/cards/updateguard.svg" alt="CatCore UpdateGuard" width="100%" /></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/Vexcord"><img src="assets/lab/vexcord.svg" alt="Vexcord — Android Discord extensions" width="100%" /></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/Vexaura"><img src="assets/lab/vexaura.svg" alt="Vexaura — Android music experience" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/Packetlab"><img src="assets/lab/packetlab.svg" alt="PacketLab — Offline network simulator" width="100%" /></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/VSI"><img src="assets/lab/vsi.svg" alt="VSI — Virtual Source Installer" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/Raspberry-Manager"><img src="assets/lab/raspberry.svg" alt="Raspberry Manager — Raspberry Pi workspace" width="100%" /></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/CatHook-MultiTask-Launcher"><img src="assets/lab/cathook.svg" alt="CatHook MultiTask — Multitasking &amp; workspaces" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/CatCore-UpdateGuard"><img src="assets/lab/updateguard.svg" alt="CatCore UpdateGuard — Android update management" width="100%" /></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ctrl-mietze/ValacedXposed"><img src="assets/lab/valanced.svg" alt="ValancedX — Xposed-based Discord fork" width="100%" /></a></td>
   </tr>
 </table>
 </div>
 
-**[Veyra Root](https://github.com/ctrl-mietze/Veyra)** — An Android root and kernel-research project that prioritizes exact device evidence over guessed kernel writes. The public **v2.0.0** release includes root/provider management and research tooling. [Latest release ↗](https://github.com/ctrl-mietze/Veyra/releases/latest)
+**More experiments:** [Dioxamine](https://github.com/ctrl-mietze/Dioxamine) · [DIOXAMINE Plugin Store](https://github.com/ctrl-mietze/DIOXAMINE-plugin-store) · [All repositories](https://github.com/ctrl-mietze?tab=repositories)
 
-**[VSI — Virtual Source Installer](https://github.com/ctrl-mietze/VSI)** — An Android package installer for APKs and split-package workflows with Root, Shizuku and experimental framework integrations. Built from the open-source SAI foundation, with attribution and GPLv3 licensing preserved. *In active development.*
+## 02 / Under the hood
 
-**[CatHook MultiTask](https://github.com/ctrl-mietze/CatHook-MultiTask-Launcher)** — Android multitasking and workspace experiments with LSPosed integration, task management and compatibility-oriented launch flows.
+I work across Android application development, operating systems, system integration and reverse engineering. My focus is understanding how a system works before changing it.
 
-**[CatCore UpdateGuard](https://github.com/ctrl-mietze/CatCore-UpdateGuard)** — A Termux-based toolkit to manage unwanted Android OTA/update components using Root, ADB or Shizuku. Designed for users who want control over when device updates happen.
-
-<sub>Other public work includes the <a href="https://github.com/ctrl-mietze/DIOXAMINE-plugin-store">DIOXAMINE Plugin Store</a> and earlier <a href="https://github.com/ctrl-mietze/Dioxamine">Dioxamine experiments</a>.</sub>
-
-### 03 / My toolkit
+| Layer | Focus |
+| :-- | :-- |
+| **Applications** | Kotlin, Java, Jetpack Compose, Android SDK |
+| **System integration** | ADB, Shizuku, LSPosed, KernelSU |
+| **Research** | Android internals, Linux, kernel compatibility |
+| **Engineering** | Bash, PowerShell, Git, Gradle, automation |
+| **Infrastructure** | Linux, Raspberry Pi, networking |
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Android-0b0b12?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" />
-<img src="https://img.shields.io/badge/Kotlin-0b0b12?style=flat-square&logo=kotlin&logoColor=a78bfa" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Java-0b0b12?style=flat-square&logo=openjdk&logoColor=fbbf24" alt="Java" />
-<img src="https://img.shields.io/badge/Bash%20%2F%20Termux-0b0b12?style=flat-square&logo=gnubash&logoColor=white" alt="Bash and Termux" />
-<img src="https://img.shields.io/badge/PowerShell-0b0b12?style=flat-square&logo=powershell&logoColor=60a5fa" alt="PowerShell" />
-<img src="https://img.shields.io/badge/Linux-0b0b12?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-<img src="https://img.shields.io/badge/Gradle-0b0b12?style=flat-square&logo=gradle&logoColor=67c4aa" alt="Gradle" />
-<img src="https://img.shields.io/badge/Git-0b0b12?style=flat-square&logo=git&logoColor=f97316" alt="Git" />
-
-<br />
-
-<img src="https://img.shields.io/badge/KernelSU-Root%20Framework-a36eff?style=flat-square" alt="KernelSU" />
-<img src="https://img.shields.io/badge/LSPosed-System%20Hooks-895aff?style=flat-square" alt="LSPosed" />
-<img src="https://img.shields.io/badge/Shizuku-Privileged%20APIs-7c5bec?style=flat-square" alt="Shizuku" />
-<img src="https://img.shields.io/badge/ADB%20%26%20Fastboot-Device%20Tooling-6550a8?style=flat-square" alt="ADB and Fastboot" />
+<img src="https://img.shields.io/badge/Android-100d16?style=for-the-badge&amp;logo=android&amp;logoColor=74d6a0" alt="Android" />
+<img src="https://img.shields.io/badge/Kotlin-100d16?style=for-the-badge&amp;logo=kotlin&amp;logoColor=b39aff" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Java-100d16?style=for-the-badge&amp;logo=openjdk&amp;logoColor=f4ba8a" alt="Java" />
+<img src="https://img.shields.io/badge/Linux-100d16?style=for-the-badge&amp;logo=linux&amp;logoColor=e5d9ff" alt="Linux" />
+<img src="https://img.shields.io/badge/Git-100d16?style=for-the-badge&amp;logo=git&amp;logoColor=f28f77" alt="Git" />
+<img src="https://img.shields.io/badge/Termux-100d16?style=for-the-badge&amp;logo=gnubash&amp;logoColor=c2abff" alt="Termux and Bash" />
+<img src="https://img.shields.io/badge/Gradle-100d16?style=for-the-badge&amp;logo=gradle&amp;logoColor=8cd8c0" alt="Gradle" />
+<img src="https://img.shields.io/badge/Raspberry_Pi-100d16?style=for-the-badge&amp;logo=raspberrypi&amp;logoColor=f287ab" alt="Raspberry Pi" />
 
 </div>
 
-### 04 / Engineering principles
+## 03 / Research philosophy
 
-| Principle | What it means to me |
-| :-- | :-- |
-| **Evidence over assumptions** | Never treat a similar device name or kernel version as proof of compatibility. |
-| **User control** | Powerful operations should be explicit, reversible where possible and easy to understand. |
-| **Clean architecture** | Keep system-level logic testable and separate from presentation. |
-| **Credit the foundations** | Respect upstream projects, their authors and their licenses. |
+```text
+$ ./engineering --principles
 
-### 05 / Follow the journey
+[01] Understand the system before changing it.
+[02] Prefer evidence over assumptions.
+[03] Keep powerful operations explicit.
+[04] Build for user control and reproducibility.
+[05] Credit the projects that made it possible.
+```
+
+Root access is about informed control over your own device. Device compatibility, clear diagnostics, proper attribution and careful testing are essential to how I approach system-level development.
+
+## 04 / Follow the development
 
 <div align="center">
 
-**Android is more interesting when you can understand it — and make it your own.**
+<a href="https://github.com/ctrl-mietze?tab=repositories"><b>Browse the source</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/ctrl-mietze/Veyra/releases"><b>Veyra releases</b></a> &nbsp;·&nbsp;
+<a href="https://www.reddit.com/r/VeyraCore/"><b>r/VeyraCore</b></a>
 
-<a href="https://github.com/ctrl-mietze/Veyra">Explore Veyra Root</a> &nbsp;·&nbsp;
-<a href="https://github.com/ctrl-mietze?tab=repositories">Browse repositories</a> &nbsp;·&nbsp;
-<a href="https://www.reddit.com/r/VeyraCore/">Join r/VeyraCore</a>
+<img src="assets/lab/footer.svg" width="100%" alt="Curiosity is the starting point. Build, understand, evolve." />
 
-<br />
-
-<sub>Designed for curiosity. Built with care. Made by ctrl-mietze. 💜</sub>
+<sub>Made by ctrl-mietze · Designed for curiosity · Built with care 💜</sub>
 
 </div>
