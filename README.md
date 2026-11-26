@@ -1,12 +1,20 @@
 <div align="center">
 
-<img src="assets/veyra-ui/header.svg" width="960" alt="ctrl-mietze — Creator of Veyra" />
+<img src="assets/veyra-ui/header.svg" width="960" alt="ctrl-mietze — Creator of Veyra, Android and web developer" />
 
-Android development · Root research · System integration
+Android development · Web development · Root research · System integration
+
+**Creator of Veyra · Website creator & developer of [finizium.de](https://finizium.de) and [schell-galabau.de](https://schell-galabau.de)**
 
 [**Veyra Root releases**](https://github.com/ctrl-mietze/Veyra/releases/latest) &nbsp;·&nbsp; [**Repositories**](https://github.com/ctrl-mietze?tab=repositories) &nbsp;·&nbsp; [**Community**](https://www.reddit.com/r/VeyraCore/)
 
 </div>
+
+## Web projects
+
+**[finizium.de](https://finizium.de)** · Website development
+
+**[schell-galabau.de](https://schell-galabau.de)** · Website development
 
 ## Veyra projects
 
@@ -28,7 +36,7 @@ Android development · Root research · System integration
 
 ## About me
 
-I'm Mietze, the creator of Veyra. I build Android apps and system tools, explore Android internals and work on making device control more accessible.
+I'm Mietze, the creator of Veyra. I develop Android apps, websites and system tools. My work spans web development, Android internals and device control.
 
 My interests include root frameworks, Linux, reverse engineering, networking and native Android development.
 
@@ -36,7 +44,11 @@ My interests include root frameworks, Linux, reverse engineering, networking and
 
 **Languages & tools**
 
-Kotlin · Java · Bash · PowerShell · Git · Gradle
+Kotlin · Java · JavaScript · HTML · CSS · Bash · PowerShell · Git · Gradle
+
+**Web development**
+
+JavaScript · HTML5 · CSS3 · Frontend & backend development · Responsive design · Web animations · REST APIs · Web hosting · DNS
 
 **Android**
 
