@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="assets/veyra-ui/header.svg" width="960" alt="ctrl-mietze — Creator of Veyra, Android and web developer" />
+<img src="assets/veyra-ui/hero-mask.svg" width="100%" alt="CTRL MIETZE — Your device. Your rules. Your root. Creator of Veyra, Android and web developer." />
 
 Android development · Web development · Root research · System integration
 
 **Creator of Veyra · Website creator & developer of [finizium.de](https://finizium.de) and [schell-galabau.de](https://schell-galabau.de)**
 
-[**Veyra Root releases**](https://github.com/ctrl-mietze/Veyra/releases/latest) &nbsp;·&nbsp; [**Repositories**](https://github.com/ctrl-mietze?tab=repositories) &nbsp;·&nbsp; [**Community**](https://www.reddit.com/r/VeyraCore/)
+<a href="https://github.com/ctrl-mietze/Veyra/releases/latest"><img src="https://img.shields.io/github/v/release/ctrl-mietze/Veyra?style=for-the-badge&amp;label=Veyra%20Root&amp;labelColor=17111D&amp;color=A855F7" alt="Veyra Root latest release" /></a>
+<a href="https://github.com/ctrl-mietze?tab=repositories"><img src="https://img.shields.io/badge/Repositories-17111D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
+<a href="https://www.reddit.com/r/VeyraCore/"><img src="https://img.shields.io/badge/r%2FVeyraCore-17111D?style=for-the-badge&amp;logo=reddit&amp;logoColor=B478F8" alt="VeyraCore community" /></a>
 
 </div>
 
