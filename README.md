@@ -47,7 +47,7 @@ The tools I build, the systems I explore, and the ideas I'm bringing to life. Se
 </table>
 </div>
 
-**More experiments:** [Dioxamine](https://github.com/ctrl-mietze/Dioxamine) · [DIOXAMINE Plugin Store](https://github.com/ctrl-mietze/DIOXAMINE-plugin-store) · [All repositories](https://github.com/ctrl-mietze?tab=repositories)
+**My projects:** [VeyraCore](https://github.com/ctrl-mietze/VeyraCore) · [Vexcord](https://github.com/ctrl-mietze/Vexcord) · [Vexaura](https://github.com/ctrl-mietze/Vexaura) · [PacketLab](https://github.com/ctrl-mietze/Packetlab) · [All repositories](https://github.com/ctrl-mietze?tab=repositories)
 
 ## 02 / Under the hood
 
