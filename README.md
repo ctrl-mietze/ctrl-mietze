@@ -57,18 +57,50 @@ I build apps, websites and system tools with a particular interest in Android in
 ## Tech stack
 
 ### Languages
-`Kotlin` · `Java` · `JavaScript` · `HTML5` · `CSS3` · `Bash` · `PowerShell`
+
+<p align="left">
+<img src="https://img.shields.io/badge/Kotlin-17111D?style=for-the-badge&amp;logo=kotlin&amp;logoColor=B478F8" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Java-17111D?style=for-the-badge&amp;logo=openjdk&amp;logoColor=F4BA8A" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-17111D?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-17111D?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-17111D?style=for-the-badge&amp;logo=css3&amp;logoColor=65A9F2" alt="CSS3" />
+<img src="https://img.shields.io/badge/Bash-17111D?style=for-the-badge&amp;logo=gnubash&amp;logoColor=D8E6DE" alt="Bash" />
+<img src="https://img.shields.io/badge/PowerShell-17111D?style=for-the-badge&amp;logo=powershell&amp;logoColor=5391FE" alt="PowerShell" />
+</p>
 
 ### Android & system research
-`Jetpack Compose` · `ADB` · `Shizuku` · `LSPosed` · `KernelSU`
+
+<p align="left">
+<img src="https://img.shields.io/badge/Jetpack%20Compose-17111D?style=for-the-badge&amp;logo=jetpackcompose&amp;logoColor=8BD3FF" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/ADB-17111D?style=for-the-badge&amp;logo=android&amp;logoColor=74D6A0" alt="ADB" />
+<img src="https://img.shields.io/badge/Shizuku-17111D?style=for-the-badge" alt="Shizuku" />
+<img src="https://img.shields.io/badge/LSPosed-17111D?style=for-the-badge" alt="LSPosed" />
+<img src="https://img.shields.io/badge/KernelSU-17111D?style=for-the-badge" alt="KernelSU" />
+</p>
 
 Native Android development, root research, system integration and device management.
 
 ### Web development
-Frontend & backend · Responsive design · Web animations · REST APIs · Hosting · DNS
+
+<p align="left">
+<img src="https://img.shields.io/badge/Frontend-17111D?style=for-the-badge" alt="Frontend" />
+<img src="https://img.shields.io/badge/Backend-17111D?style=for-the-badge" alt="Backend" />
+<img src="https://img.shields.io/badge/Responsive%20design-17111D?style=for-the-badge" alt="Responsive design" />
+<img src="https://img.shields.io/badge/Web%20animations-17111D?style=for-the-badge" alt="Web animations" />
+<img src="https://img.shields.io/badge/REST%20APIs-17111D?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Hosting-17111D?style=for-the-badge" alt="Hosting" />
+<img src="https://img.shields.io/badge/DNS-17111D?style=for-the-badge" alt="DNS" />
+</p>
 
 ### Infrastructure & tooling
-`Linux` · `Termux` · `Raspberry Pi` · `Git` · `Gradle`
+
+<p align="left">
+<img src="https://img.shields.io/badge/Linux-17111D?style=for-the-badge&amp;logo=linux&amp;logoColor=E5D9FF" alt="Linux" />
+<img src="https://img.shields.io/badge/Termux-17111D?style=for-the-badge&amp;logo=gnubash&amp;logoColor=C2ABFF" alt="Termux" />
+<img src="https://img.shields.io/badge/Raspberry%20Pi-17111D?style=for-the-badge&amp;logo=raspberrypi&amp;logoColor=E84A77" alt="Raspberry Pi" />
+<img src="https://img.shields.io/badge/Git-17111D?style=for-the-badge&amp;logo=git&amp;logoColor=F28F77" alt="Git" />
+<img src="https://img.shields.io/badge/Gradle-17111D?style=for-the-badge&amp;logo=gradle&amp;logoColor=8CD8C0" alt="Gradle" />
+</p>
 
 Networking, self-hosting, automation and system administration.
 
