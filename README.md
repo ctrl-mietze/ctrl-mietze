@@ -2,9 +2,11 @@
 
 <img src="assets/veyra-ui/hero-mask.svg" width="100%" alt="CTRL MIETZE — Your device. Your rules. Your root. Creator of Veyra, Android and web developer." />
 
-Android development · Web development · Root research · System integration
+**Creator of Veyra · Android & Web Developer**
 
-**Creator of Veyra · Website creator & developer of [finizium.de](https://finizium.de) and [schell-galabau.de](https://schell-galabau.de)**
+Root research · System integration · Reverse engineering
+
+Creator & developer of **[finizium.de](https://finizium.de)** and **[schell-galabau.de](https://schell-galabau.de)**
 
 <a href="https://github.com/ctrl-mietze/Veyra/releases/latest"><img src="https://img.shields.io/github/v/release/ctrl-mietze/Veyra?style=for-the-badge&amp;label=Veyra%20Root&amp;labelColor=17111D&amp;color=A855F7" alt="Veyra Root latest release" /></a>
 <a href="https://github.com/ctrl-mietze?tab=repositories"><img src="https://img.shields.io/badge/Repositories-17111D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
@@ -12,13 +14,19 @@ Android development · Web development · Root research · System integration
 
 </div>
 
-## Web projects
+## Web development
 
-**[finizium.de](https://finizium.de)** · Website development
+Selected websites designed and developed by me.
 
-**[schell-galabau.de](https://schell-galabau.de)** · Website development
+**[finizium.de ↗](https://finizium.de)**  
+Financial services website
+
+**[schell-galabau.de ↗](https://schell-galabau.de)**  
+Landscaping business website
 
 ## Veyra projects
+
+Android apps, system tools and independent software projects.
 
 <div align="center">
 
@@ -34,33 +42,41 @@ Android development · Web development · Root research · System integration
 <a href="https://github.com/ctrl-mietze/ValacedXposed"><img src="assets/veyra-ui/valanced.svg" width="720" alt="ValancedX — Xposed extension framework fork" /></a><br />
 </div>
 
-**My projects:** [VeyraCore](https://github.com/ctrl-mietze/VeyraCore) · [Vexcord](https://github.com/ctrl-mietze/Vexcord) · [Vexaura](https://github.com/ctrl-mietze/Vexaura) · [PacketLab](https://github.com/ctrl-mietze/Packetlab) · [All repositories](https://github.com/ctrl-mietze?tab=repositories)
+<div align="center">
 
-## About me
+[**Explore all repositories ↗**](https://github.com/ctrl-mietze?tab=repositories)
 
-I'm Mietze, the creator of Veyra. I develop Android apps, websites and system tools. My work spans web development, Android internals and device control.
+</div>
 
-My interests include root frameworks, Linux, reverse engineering, networking and native Android development.
+## About
 
-## Development
+I'm **Mietze**, the creator of **Veyra** and a developer working across Android, web and Linux.
 
-**Languages & tools**
+I build apps, websites and system tools with a particular interest in Android internals, root frameworks and reverse engineering. I enjoy working on both the interface and the underlying system.
 
-Kotlin · Java · JavaScript · HTML · CSS · Bash · PowerShell · Git · Gradle
+## Tech stack
 
-**Web development**
+### Languages
+`Kotlin` · `Java` · `JavaScript` · `HTML5` · `CSS3` · `Bash` · `PowerShell`
 
-JavaScript · HTML5 · CSS3 · Frontend & backend development · Responsive design · Web animations · REST APIs · Web hosting · DNS
+### Android & system research
+`Jetpack Compose` · `ADB` · `Shizuku` · `LSPosed` · `KernelSU`
 
-**Android**
+Native Android development, root research, system integration and device management.
 
-Jetpack Compose · ADB · Shizuku · LSPosed · KernelSU
+### Web development
+Frontend & backend · Responsive design · Web animations · REST APIs · Hosting · DNS
 
-**Systems**
+### Infrastructure & tooling
+`Linux` · `Termux` · `Raspberry Pi` · `Git` · `Gradle`
 
-Linux · Termux · Raspberry Pi · Networking
+Networking, self-hosting, automation and system administration.
 
-I care about device compatibility, clear diagnostics, reproducible results and giving credit to upstream projects.
+## Development principles
+
+- **Understand the system.** Evidence before assumptions.
+- **Keep control with the user.** Clear permissions and understandable tools.
+- **Build with care.** Compatibility, reproducibility and upstream attribution.
 
 ---
 
