@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">CTRL MIETZE — Your device. Your rules.</title><desc id="desc">Creator of Veyra, Android and web developer, with the original violet cat mask.</desc>
+<defs>
+ <linearGradient id="accent"><stop stop-color="#f0e6ff"/><stop offset=".55" stop-color="#b49aff"/><stop offset="1" stop-color="#9366ff"/></linearGradient>
+ <linearGradient id="beam"><stop stop-color="#c9a8ff" stop-opacity="0"/><stop offset=".5" stop-color="#d9bfff"/><stop offset="1" stop-color="#c9a8ff" stop-opacity="0"/></linearGradient>
+ <filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+ .orbit {transform-origin: 923px 218px; animation: orbit 28s linear infinite}
+ .counter {transform-origin:923px 218px; animation: orbit 43s linear infinite reverse}
+ .pulse {animation:pulse 4.8s ease-in-out infinite}
+ .scan {animation:scan 7s ease-in-out infinite}
+ @keyframes orbit {to {transform:rotate(360deg)}}
+ @keyframes pulse {0%,100%{opacity:.65} 50%{opacity:1}}
+ @keyframes scan {0%,100%{transform:translateX(0);opacity:.2} 50%{transform:translateX(185px);opacity:.9}}
+ @media(prefers-reduced-motion:reduce){.orbit,.counter,.pulse,.scan{animation:none}}
+</style>
+ <rect x="43" y="38" width="8" height="8" rx="4" fill="#bba0ff" class="pulse"/>
+ <text x="63" y="49" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#e6dcf9">CTRL MIETZE</text>
+ <text x="63" y="78" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="2.6" fill="#9c8ab7">CREATOR OF VEYRA</text>
+ <text x="60" y="172" font-family="Arial,Helvetica,sans-serif" font-size="74" font-weight="800" letter-spacing="-2" fill="#faf8ff">YOUR DEVICE.</text>
+ <text x="60" y="253" font-family="Arial,Helvetica,sans-serif" font-size="74" font-weight="800" letter-spacing="-2" fill="url(#accent)">YOUR RULES.</text>
+ <text x="64" y="296" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#d1c2e9">Android &amp; web development</text>
+ <text x="64" y="329" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="1.4" fill="#ae9ec7">ROOT RESEARCH  /  SYSTEM INTEGRATION</text>
+ <path d="M64 357H615" stroke="#393046"/><path d="M64 357H168" stroke="#b399ff" stroke-width="2"/><path d="M64 357H170" stroke="url(#beam)" stroke-width="3" class="scan"/>
+ <text x="64" y="394" font-family="monospace" font-size="20" letter-spacing=".3" fill="#d1b5ff">finizium.de  ·  schell-galabau.de</text>
+ <circle cx="923" cy="218" r="177" fill="none" stroke="#9575c5" stroke-opacity=".18"/>
+ <g class="orbit"><circle cx="923" cy="218" r="163" fill="none" stroke="#9a70e9" stroke-width="2" stroke-dasharray="93 55 4 35 19 70" opacity=".55"/><circle cx="923" cy="55" r="5" fill="#d6c0ff" filter="url(#glow)"/><circle cx="760" cy="218" r="3" fill="#b39aff"/></g>
+ <g class="counter"><circle cx="923" cy="218" r="145" fill="none" stroke="#ab85f4" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="48 8 3 25"/><path d="M778 218h12M1056 218h12M923 73v12M923 351v12" stroke="#e0c9ff" stroke-width="2"/><circle cx="1068" cy="218" r="3" fill="#dfc7ff" filter="url(#glow)"/></g>
+ <circle cx="923" cy="218" r="125" fill="none" stroke="#5b4181"/>
+ <g transform="translate(-37 14)">
+ <path d="M855 144L868 92L925 121Q960 109 995 121L1053 92L1066 144Q1094 179 1071 230Q1040 288 960 291Q880 288 849 230Q826 180 855 144Z" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M884 130L878 109L915 134M1036 130L1042 109L1005 134" stroke="#d3b3ff" stroke-opacity=".85" stroke-width="2" fill="none"/>
+ <g class="pulse" filter="url(#glow)" fill="#cba6ff"><path d="M879 184Q907 163 939 188Q909 209 879 184Z"/><path d="M1041 184Q1013 163 981 188Q1011 209 1041 184Z"/><path d="M956 149L960 140L964 149L973 153L964 157L960 166L956 157L947 153Z"/></g>
+ <path d="M920 245L960 277L1000 245" fill="none" stroke="#b38cff" stroke-width="2.5" stroke-linecap="round"/>
+ <path d="M942 223L960 229L978 223L960 245Z" fill="#c7a2ff"/>
+ <path d="M910 238L852 228M910 246L852 253M1010 238L1068 228M1010 246L1068 253" stroke="#b48ae6" stroke-opacity=".72" stroke-width="2" stroke-linecap="round"/>
+ </g>
+ <rect x="841" y="392" width="164" height="26" rx="13" fill="none" stroke="#61468d"/>
+ <text x="923" y="410" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="1.8" fill="#cdb4ff">YOUR ROOT.</text>
+</svg>
