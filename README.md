@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/veyra-ui/hero-mask.svg" width="100%" alt="CTRL MIETZE — Your device. Your rules. Your root. Creator of Veyra, Android and web developer." />
+<img src="assets/veyra-ui/hero-mask-transparent.svg" width="100%" alt="CTRL MIETZE — Your device. Your rules. Your root. Creator of Veyra, Android and web developer." />
 
 **Creator of Veyra · Android & Web Developer**
 
